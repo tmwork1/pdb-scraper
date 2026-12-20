@@ -20,6 +20,23 @@ ATTR_RE = re.compile(r'data-([a-z-]+)="([^"]*)"')
 ICON_RE = re.compile(r'pokemons/(\d{4})(?:_(\d{2}))?\.png')
 
 
+MEGA_SUFFIX_RE = re.compile(r'^メガ(.+?)[XYZＸＹＺ]?$')
+
+
+def base_dex_of_mega(name, dex_by_name):
+    """アイコンURLから図鑑番号が取れないメガ(メガガブリアスZ 等)の図鑑番号を、基本種の名前から引く。
+
+    「メガ」と末尾の X/Y/Z(全角も)を外した名前が、同じ masterData の pokemons に**完全一致で**
+    1つの図鑑番号として存在するときだけ採用する。リージョンフォーム等で基本種が複数の
+    図鑑番号に当たる/当たらない場合は None のまま(別種に誤って当てない)。
+    """
+    m = MEGA_SUFFIX_RE.match(name or '')
+    if not m:
+        return None
+    dexes = dex_by_name.get(m.group(1), set())
+    return next(iter(dexes)) if len(dexes) == 1 else None
+
+
 def route_data(decoded):
     for k, v in decoded.items():
         if k.startswith('routes/') and isinstance(v, dict) and 'data' in v:
@@ -38,6 +55,12 @@ def build(path):
     N = {n['id']: n['name'] for n in md['natures']}
     A = {a['id']: a['name'] for a in md['abilities']}
 
+    dex_by_name = {}
+    for p in md['pokemons']:
+        ic = ICON_RE.search(p.get('icon') or '')
+        if ic:
+            dex_by_name.setdefault(p['name'], set()).add(int(ic.group(1)))
+
     members = []
     for m in CARD_RE.finditer(art.get('body') or ''):
         a = {k: html.unescape(v) for k, v in ATTR_RE.findall(m.group(1))}
@@ -50,7 +73,7 @@ def build(path):
         ab = [A.get(x) for x in json.loads(a['ability-ids'])] if a.get('ability-ids') else []
         members.append({
             'pokesol_name': p['name'],
-            'dex_no': int(icon.group(1)) if icon else None,
+            'dex_no': int(icon.group(1)) if icon else base_dex_of_mega(p['name'], dex_by_name),
             'form_no': int(icon.group(2)) if icon and icon.group(2) else 0,
             'item_name': I.get(int(a['item-id'])) if a.get('item-id') else None,
             'nature': N.get(int(a['nature-id'])) if a.get('nature-id') else None,

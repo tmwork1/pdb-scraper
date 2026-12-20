@@ -3,7 +3,7 @@
  "season_name": "M-1",
  "rule": 0,
  "rule_name": "single",
- "updated_at": "2026-06-04 22:50:11",
+ "updated_at": "2026-12-07 11:00:27",
  "ev_scale": {
   "per_stat_max": 32,
   "total": 66,
@@ -12593,7 +12593,7 @@
    "trainer_name": "케미",
    "article_url": "https://blog.naver.com/eliy1eliy/224285022659",
    "article_type": "article",
-   "article_title": "構築記事",
+   "article_title": "[시즌M-A 최고최종 2679점, 세계 67위] 엑자캥카 스탠 파티소개",
    "article_host": "blog.naver.com",
    "members": [
     {
@@ -13223,7 +13223,8 @@
      "move_names": [
       "トリックフラワー",
       "はたきおとす",
-      "トリプルアクセル"
+      "トリプルアクセル",
+      "かみなりパンチ"
      ],
      "evs": [
       0,
@@ -14767,10 +14768,10 @@
    "rank": 80,
    "rating": 2670.025,
    "trainer_name": "엄엄태현",
-   "article_url": "https://gall.dcinside.com/mgallery/board/view/?id=pkmchampions&no=87613&exception_mode=recommend&page=1",
+   "article_url": "https://m.dcinside.com/board/pkmchampions/87613",
    "article_type": "article",
-   "article_title": "構築記事",
-   "article_host": "gall.dcinside.com",
+   "article_title": "최종 2670점 / 80위 특수루카리오와 방어브리두라스, 죽살연어 파티 - 포켓몬 챔피언스 마이너 갤러리",
+   "article_host": "m.dcinside.com",
    "members": [
     {
      "slot": 1,
@@ -16678,32 +16679,26 @@
      "category": "一般",
      "item_name": "マフォクシナイト",
      "tera_type": null,
-     "nature": null,
+     "nature": "ひかえめ",
      "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "move_names": [
+      "マジカルシャイン"
+     ],
+     "evs": [
+      31,
+      0,
+      5,
+      11,
+      0,
+      19
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -16719,32 +16714,28 @@
      "category": "一般",
      "item_name": "きあいのタスキ",
      "tera_type": null,
-     "nature": null,
+     "nature": "ようき",
      "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "move_names": [
+      "じしん",
+      "スケイルショット",
+      "ステルスロック"
+     ],
+     "evs": [
+      0,
+      31,
+      3,
+      0,
+      0,
+      32
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -16760,32 +16751,27 @@
      "category": "一般",
      "item_name": "カゴのみ",
      "tera_type": null,
-     "nature": null,
+     "nature": "ひかえめ",
      "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "move_names": [
+      "ねむる",
+      "りゅうせいぐん"
+     ],
+     "evs": [
+      26,
+      0,
+      1,
+      25,
+      1,
+      13
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -16801,32 +16787,26 @@
      "category": "一般",
      "item_name": "ラムのみ",
      "tera_type": null,
-     "nature": null,
+     "nature": "いじっぱり",
      "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "move_names": [
+      "ドレインパンチ"
+     ],
+     "evs": [
+      2,
+      32,
+      32,
+      0,
+      0,
+      0
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -16842,32 +16822,29 @@
      "category": "一般",
      "item_name": "オボンのみ",
      "tera_type": null,
-     "nature": null,
+     "nature": "ひかえめ",
      "ability": null,
      "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "evs": [
+      32,
+      0,
+      0,
+      30,
+      0,
+      4
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "moves",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -16883,32 +16860,29 @@
      "category": "一般",
      "item_name": "ガルーラナイト",
      "tera_type": null,
-     "nature": null,
+     "nature": "いじっぱり",
      "ability": null,
      "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "evs": [
+      21,
+      32,
+      3,
+      0,
+      1,
+      9
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "moves",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     }
@@ -17578,30 +17552,30 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "かみなりパンチ",
+      "トリプルアクセル",
+      "けたぐり",
+      "ふいうち"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -17619,30 +17593,30 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "サイコショック",
+      "かえんほうしゃ",
+      "マジカルシャイン",
+      "わるだくみ"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -17660,30 +17634,30 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "ムーンフォース",
+      "サイコノイズ",
+      "アンコール",
+      "アクアジェット"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -17701,30 +17675,30 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "バレットパンチ",
+      "むしくい",
+      "ダメおし",
+      "つるぎのまい"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -17742,30 +17716,30 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "ラスターカノン",
+      "りゅうのはどう",
+      "ほえる",
+      "ステルスロック"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -17783,30 +17757,30 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "こおりのキバ",
+      "じしん",
+      "パワーウィップ",
+      "りゅうのまい"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     }
@@ -24270,30 +24244,27 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "じしん"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -24311,30 +24282,27 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "アンコール"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -29255,23 +29223,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       }
      ]
     },
@@ -29296,23 +29264,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       }
      ]
     },
@@ -29337,23 +29305,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       }
      ]
     },
@@ -29378,23 +29346,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       }
      ]
     },
@@ -29419,23 +29387,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       }
      ]
     },
@@ -29460,23 +29428,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの記事本文が空で、記事タイトルも None。記事URLはX(旧Twitter)の投稿で、本文からは個体情報を読み取れない"
       }
      ]
     }
@@ -31387,7 +31355,8 @@
      "nature": null,
      "ability": null,
      "move_names": [
-      "むしのさざめき"
+      "むしのさざめき",
+      "ほのおのまい"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -38731,7 +38700,8 @@
      "move_names": [
       "アシストパワー",
       "ムーンフォース",
-      "コスモパワー"
+      "コスモパワー",
+      "つきのひかり"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -43181,7 +43151,7 @@
    "trainer_name": "애기용니블",
    "article_url": "https://m.cafe.naver.com/nivrlair/3483",
    "article_type": "article",
-   "article_title": "네이버 카페",
+   "article_title": "【레귤M-A 시즌1 최종 2596점, 세계 288위】 니블이의 한캥팬새 스탠 파티 소개",
    "article_host": "m.cafe.naver.com",
    "members": [
     {
@@ -43789,6 +43759,7 @@
      "move_names": [
       "ヘドロばくだん",
       "だいちのちから",
+      "やどりぎのタネ",
       "こうごうせい"
      ],
      "evs": [
@@ -44484,6 +44455,7 @@
      "ability": "ばけのかわ",
      "move_names": [
       "イカサマ",
+      "やどりぎのタネ",
       "みがわり",
       "どくびし"
      ],
@@ -48450,7 +48422,8 @@
      "nature": null,
      "ability": null,
      "move_names": [
-      "ステルスロック"
+      "ステルスロック",
+      "まきびし"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -48757,6 +48730,8 @@
      "ability": null,
      "move_names": [
       "ソーラービーム",
+      "ウェザーボール",
+      "げんしのちから",
       "みがわり"
      ],
      "evs": [
@@ -48832,6 +48807,7 @@
      "move_names": [
       "ひけん・ちえなみ",
       "せいなるつるぎ",
+      "シェルブレード",
       "クイックターン"
      ],
      "evs": [
@@ -48907,6 +48883,7 @@
      "move_names": [
       "アイアンヘッド",
       "ドラゴンテール",
+      "ミラーコート",
       "ステルスロック"
      ],
      "evs": [
@@ -53692,32 +53669,24 @@
      "category": "一般",
      "item_name": "フラエッテナイト",
      "tera_type": null,
-     "nature": null,
+     "nature": "いじっぱり",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "アクアテール"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -53775,22 +53744,22 @@
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "moves",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       }
      ]
     },
@@ -53816,22 +53785,22 @@
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "moves",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       }
      ]
     }
@@ -54312,34 +54281,25 @@
      "category": "一般",
      "item_name": "きあいのタスキ",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
-     "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      }
-     ]
+     "nature": "ようき",
+     "ability": "さめはだ",
+     "move_names": [
+      "スケイルショット",
+      "じしん",
+      "ほのおのキバ",
+      "つるぎのまい"
+     ],
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
+     "extraction_issues": []
     },
     {
      "slot": 2,
@@ -54353,34 +54313,25 @@
      "category": "一般",
      "item_name": "オボンのみ",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
-     "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      }
-     ]
+     "nature": "おだやか",
+     "ability": "じきゅうりょく",
+     "move_names": [
+      "ラスターカノン",
+      "10まんボルト",
+      "ステルスロック",
+      "ほえる"
+     ],
+     "evs": [
+      32,
+      0,
+      1,
+      0,
+      30,
+      3
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -54394,34 +54345,25 @@
      "category": "一般",
      "item_name": "ギャラドスナイト",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
-     "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      }
-     ]
+     "nature": "いじっぱり",
+     "ability": "さめはだ",
+     "move_names": [
+      "パワーウィップ",
+      "じしん",
+      "こおりのキバ",
+      "りゅうのまい"
+     ],
+     "evs": [
+      1,
+      32,
+      1,
+      0,
+      0,
+      32
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -54435,34 +54377,25 @@
      "category": "一般",
      "item_name": "ハッサムナイト",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
-     "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      }
-     ]
+     "nature": "いじっぱり",
+     "ability": "テクニシャン",
+     "move_names": [
+      "バレットパンチ",
+      "はたきおとす",
+      "インファイト",
+      "つるぎのまい"
+     ],
+     "evs": [
+      16,
+      32,
+      0,
+      0,
+      0,
+      18
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -54476,34 +54409,25 @@
      "category": "一般",
      "item_name": "こだわりスカーフ",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
-     "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      }
-     ]
+     "nature": "おくびょう",
+     "ability": "げきりゅう",
+     "move_names": [
+      "ムーンフォース",
+      "うたかたのアリア",
+      "クイックターン",
+      "ハイドロカノン"
+     ],
+     "evs": [
+      0,
+      0,
+      2,
+      32,
+      0,
+      32
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -54517,34 +54441,25 @@
      "category": "一般",
      "item_name": "たべのこし",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
-     "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
-     "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      }
-     ]
+     "nature": "ずぶとい",
+     "ability": "てんねん",
+     "move_names": [
+      "フレアソング",
+      "あくび",
+      "まもる",
+      "なまける"
+     ],
+     "evs": [
+      32,
+      0,
+      27,
+      0,
+      1,
+      6
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
+     "extraction_issues": []
     }
    ]
   },
@@ -54972,7 +54887,8 @@
      "move_names": [
       "ギガドレイン",
       "ヘドロばくだん",
-      "ふいうち"
+      "ふいうち",
+      "ちからをすいとる"
      ],
      "evs": [
       32,
@@ -55437,6 +55353,7 @@
      "move_names": [
       "つるぎのまい",
       "ふいうち",
+      "ひけん・ちえなみ",
       "せいなるつるぎ"
      ],
      "evs": [
@@ -56892,7 +56809,9 @@
      "ability": null,
      "move_names": [
       "アイアンヘッド",
-      "てっぺき"
+      "てっぺき",
+      "はねやすめ",
+      "ブレイブバード"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -57697,7 +57616,7 @@
      "category": "一般",
      "item_name": "ヨプのみ",
      "tera_type": null,
-     "nature": null,
+     "nature": "ひかえめ",
      "ability": "シェルアーマー",
      "move_names": [
       "だいもんじ",
@@ -57715,13 +57634,7 @@
      ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "validation_rejected",
-       "detail": "控え目"
-      }
-     ]
+     "extraction_issues": []
     }
    ]
   },
@@ -59530,32 +59443,24 @@
      "category": "一般",
      "item_name": "オボンのみ",
      "tera_type": null,
-     "nature": null,
+     "nature": "ひかえめ",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "あくのはどう"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     }
@@ -60071,6 +59976,7 @@
      "nature": null,
      "ability": null,
      "move_names": [
+      "かみくだく",
       "だいもんじ"
      ],
      "evs": null,
@@ -60792,7 +60698,8 @@
      "move_names": [
       "りゅうせいぐん",
       "ラスターカノン",
-      "10まんボルト"
+      "10まんボルト",
+      "きあいだめ"
      ],
      "evs": [
       8,
@@ -63092,6 +62999,7 @@
      "ability": "あついしぼう",
      "move_names": [
       "じしん",
+      "つららばり",
       "こおりのつぶて",
       "ステルスロック"
      ],
@@ -64428,6 +64336,7 @@
      "nature": null,
      "ability": null,
      "move_names": [
+      "まきびし",
       "ステルスロック",
       "おにび",
       "たたりめ"
@@ -64671,6 +64580,7 @@
      "move_names": [
       "ムーンフォース",
       "めいそう",
+      "つきのひかり",
       "かえんほうしゃ"
      ],
      "evs": null,
@@ -66029,6 +65939,7 @@
      "ability": null,
      "move_names": [
       "とびひざげり",
+      "からげんき",
       "れいとうパンチ"
      ],
      "evs": null,
@@ -66846,7 +66757,8 @@
      "move_names": [
       "あくのはどう",
       "りゅうせいぐん",
-      "かえんほうしゃ"
+      "かえんほうしゃ",
+      "とんぼがえり"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -68941,23 +68853,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       }
      ]
     },
@@ -68982,23 +68894,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       }
      ]
     },
@@ -69023,23 +68935,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       }
      ]
     },
@@ -69064,23 +68976,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       }
      ]
     },
@@ -69105,23 +69017,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       }
      ]
     },
@@ -69146,23 +69058,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "ability",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "moves",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       },
       {
        "field": "evs",
-       "reason_code": "fetch_failed",
-       "detail": "http 404"
+       "reason_code": "no_extractable_content",
+       "detail": "タスクファイルの本文が空（Xの投稿のみで本文取得不可）。個体情報なし"
       }
      ]
     }
@@ -73516,7 +73428,8 @@
      "move_names": [
       "ストーンエッジ",
       "ふいうち",
-      "ばかぢから"
+      "ばかぢから",
+      "タネマシンガン"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -74633,6 +74546,236 @@
        "field": "evs",
        "reason_code": "no_extractable_content",
        "detail": "Twitter/Xのポスト形式で、「構築はおにーやんさんの構築のアマガをブリに変えて使ってました」という簡潔な説明のみです。個体情報の詳細な記載がありません。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 702,
+   "rating": 2483.411,
+   "trainer_name": "ましゅー",
+   "article_url": "https://matthew0828.hatenablog.com/entry/2026/05/16/194857",
+   "article_type": "article",
+   "article_title": "【チャンピオンズ シーズンM-1シングル 最高2706最終2483/702位】アシレーヌ入り対面⇌サイクル - 高みを目指すシングルレート",
+   "article_host": "matthew0828.hatenablog.com",
+   "members": [
+    {
+     "slot": 1,
+     "dex_no": 730,
+     "form_no": 0,
+     "species_name": "アシレーヌ",
+     "form_name": null,
+     "species_key": "アシレーヌ",
+     "type1": "みず",
+     "type2": "フェアリー",
+     "category": "一般",
+     "item_name": "オボンのみ",
+     "tera_type": null,
+     "nature": null,
+     "ability": "げきりゅう",
+     "move_names": [
+      "アンコール"
+     ],
+     "evs": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
+     "extraction_issues": [
+      {
+       "field": "nature",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      },
+      {
+       "field": "evs",
+       "reason_code": "validation_rejected",
+       "detail": "[20, null, 2, 28, 15, 2]"
+      }
+     ]
+    },
+    {
+     "slot": 2,
+     "dex_no": 635,
+     "form_no": 0,
+     "species_name": "サザンドラ",
+     "form_name": null,
+     "species_key": "サザンドラ",
+     "type1": "あく",
+     "type2": "ドラゴン",
+     "category": "一般",
+     "item_name": "くろいメガネ",
+     "tera_type": null,
+     "nature": null,
+     "ability": "ふゆう",
+     "move_names": [
+      "わるだくみ"
+     ],
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
+     "extraction_issues": [
+      {
+       "field": "nature",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      }
+     ]
+    },
+    {
+     "slot": 3,
+     "dex_no": 3,
+     "form_no": 0,
+     "species_name": "フシギバナ",
+     "form_name": null,
+     "species_key": "メガフシギバナ",
+     "type1": "くさ",
+     "type2": "どく",
+     "category": "一般",
+     "item_name": "フシギバナイト",
+     "tera_type": null,
+     "nature": null,
+     "ability": "ようりょくそ",
+     "move_names": null,
+     "evs": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
+     "extraction_issues": [
+      {
+       "field": "nature",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      },
+      {
+       "field": "moves",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      },
+      {
+       "field": "evs",
+       "reason_code": "validation_rejected",
+       "detail": "[32, null, 32, null, 1, null]"
+      }
+     ]
+    },
+    {
+     "slot": 4,
+     "dex_no": 6,
+     "form_no": 0,
+     "species_name": "リザードン",
+     "form_name": null,
+     "species_key": "メガリザードンY",
+     "type1": "ほのお",
+     "type2": "ひこう",
+     "category": "一般",
+     "item_name": "リザードナイトY",
+     "tera_type": null,
+     "nature": null,
+     "ability": "もうか",
+     "move_names": null,
+     "evs": [
+      28,
+      0,
+      32,
+      6,
+      0,
+      0
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
+     "extraction_issues": [
+      {
+       "field": "nature",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      },
+      {
+       "field": "moves",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      }
+     ]
+    },
+    {
+     "slot": 5,
+     "dex_no": 681,
+     "form_no": 0,
+     "species_name": "ギルガルド",
+     "form_name": "シールドフォルム",
+     "species_key": "ギルガルド(シールド)",
+     "type1": "はがね",
+     "type2": "ゴースト",
+     "category": "一般",
+     "item_name": "たべのこし",
+     "tera_type": null,
+     "nature": null,
+     "ability": null,
+     "move_names": [
+      "みがわり",
+      "つるぎのまい"
+     ],
+     "evs": [
+      26,
+      32,
+      0,
+      0,
+      8,
+      0
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
+     "extraction_issues": [
+      {
+       "field": "nature",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      },
+      {
+       "field": "ability",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      }
+     ]
+    },
+    {
+     "slot": 6,
+     "dex_no": 445,
+     "form_no": 0,
+     "species_name": "ガブリアス",
+     "form_name": null,
+     "species_key": "ガブリアス",
+     "type1": "ドラゴン",
+     "type2": "じめん",
+     "category": "一般",
+     "item_name": "こだわりスカーフ",
+     "tera_type": null,
+     "nature": null,
+     "ability": "さめはだ",
+     "move_names": [
+      "げきりん",
+      "ステルスロック"
+     ],
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
+     "extraction_issues": [
+      {
+       "field": "nature",
+       "reason_code": "extraction_incomplete",
+       "detail": null
       }
      ]
     }
@@ -77357,7 +77500,8 @@
      "move_names": [
       "れいとうビーム",
       "じんつうりき",
-      "ダストシュート"
+      "ダストシュート",
+      "どくびし"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -81765,30 +81909,27 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "りゅうのまい"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "validation_rejected",
+       "detail": "[null, null, null, null, 6, null]"
       }
      ]
     },
@@ -81806,30 +81947,27 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "ねがいごと"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "validation_rejected",
+       "detail": "[null, null, null, null, null, 2]"
       }
      ]
     },
@@ -81847,30 +81985,28 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "ふきとばし",
+      "あくび"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -81896,22 +82032,22 @@
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "moves",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       }
      ]
     },
@@ -81927,32 +82063,22 @@
      "category": "一般",
      "item_name": "ルカリオナイト",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
+     "nature": "むじゃき",
+     "ability": "てきおうりょく",
+     "move_names": [
+      "しんくうは",
+      "てっていこうせん",
+      "かみなりパンチ",
+      "はどうだん"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -81970,30 +82096,28 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "トリックフラワー",
+      "トリプルアクセル"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     }
@@ -82683,7 +82807,8 @@
      "ability": null,
      "move_names": [
       "あくび",
-      "どくどく"
+      "どくどく",
+      "つきのひかり"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -83169,7 +83294,8 @@
      "ability": "さいせいりょく",
      "move_names": [
       "ねっとう",
-      "てっぺき"
+      "てっぺき",
+      "なまける"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -83198,7 +83324,8 @@
      "ability": "さいせいりょく",
      "move_names": [
       "ヘドロばくだん",
-      "めいそう"
+      "めいそう",
+      "なまける"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -90158,9 +90285,9 @@
     {
      "slot": 3,
      "dex_no": 925,
-     "form_no": 0,
+     "form_no": 1,
      "species_name": "イッカネズミ",
-     "form_name": "3びきかぞく",
+     "form_name": "4ひきかぞく",
      "species_key": "イッカネズミ",
      "type1": "ノーマル",
      "type2": null,
@@ -93696,7 +93823,8 @@
      "ability": "ふゆう",
      "move_names": [
       "かえんほうしゃ",
-      "サイコショック"
+      "サイコショック",
+      "わるだくみ"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -94020,6 +94148,7 @@
      "nature": null,
      "ability": "むしのしらせ",
      "move_names": [
+      "ほのおのまい",
       "むしのさざめき",
       "サイコキネシス",
       "ちょうのまい"
@@ -96557,7 +96686,8 @@
      "nature": null,
      "ability": null,
      "move_names": [
-      "バレットパンチ"
+      "バレットパンチ",
+      "とんぼがえり"
      ],
      "evs": null,
      "extraction_source": "llm",
@@ -97474,6 +97604,7 @@
      "ability": null,
      "move_names": [
       "バレットパンチ",
+      "とんぼがえり",
       "つるぎのまい",
       "はねやすめ"
      ],
@@ -97537,16 +97668,22 @@
      "item_name": "こだわりスカーフ",
      "tera_type": null,
      "nature": "いじっぱり",
-     "ability": "きれあじ",
+     "ability": null,
      "move_names": [
-      "シェルブレード",
-      "せいなるつるぎ",
-      "ふいうち"
+      "げきりん",
+      "じしん",
+      "ゆきなだれ",
+      "ほのおのキバ"
      ],
      "evs": null,
      "extraction_source": "llm",
-     "extraction_confidence": "low",
+     "extraction_confidence": "high",
      "extraction_issues": [
+      {
+       "field": "ability",
+       "reason_code": "extraction_incomplete",
+       "detail": null
+      },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
@@ -97636,26 +97773,32 @@
      "category": "一般",
      "item_name": "たべのこし",
      "tera_type": null,
-     "nature": "いじっぱり",
+     "nature": null,
      "ability": null,
-     "move_names": [
-      "げきりん",
-      "じしん",
-      "ゆきなだれ"
-     ],
+     "move_names": null,
      "evs": null,
-     "extraction_source": "llm",
-     "extraction_confidence": "high",
+     "extraction_source": null,
+     "extraction_confidence": null,
      "extraction_issues": [
+      {
+       "field": "nature",
+       "reason_code": "extraction_incomplete",
+       "detail": "LLM候補との割当なし"
+      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": null
+       "detail": "LLM候補との割当なし"
+      },
+      {
+       "field": "moves",
+       "reason_code": "extraction_incomplete",
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": null
+       "detail": "LLM候補との割当なし"
       }
      ]
     }
@@ -97916,6 +98059,7 @@
      "move_names": [
       "つるぎのまい",
       "インファイト",
+      "かみなりパンチ",
       "バレットパンチ"
      ],
      "evs": [
@@ -97947,6 +98091,7 @@
      "move_names": [
       "りゅうのまい",
       "げきりん",
+      "かみなりパンチ",
       "しんそく"
      ],
      "evs": [
@@ -97976,7 +98121,8 @@
      "nature": "おくびょう",
      "ability": "のろわれボディ",
      "move_names": [
-      "さいみんじゅつ"
+      "さいみんじゅつ",
+      "ヘドロばくだん"
      ],
      "evs": [
       2,
@@ -98593,6 +98739,7 @@
      "nature": null,
      "ability": "ほのおのからだ",
      "move_names": [
+      "ほのおのまい",
       "むしのさざめき",
       "ちょうのまい"
      ],
@@ -101737,30 +101884,29 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "みがわり",
+      "こうごうせい",
+      "ムーンフォース"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -101776,32 +101922,24 @@
      "category": "一般",
      "item_name": "こだわりスカーフ",
      "tera_type": null,
-     "nature": null,
+     "nature": "ようき",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "クイックターン"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -101819,30 +101957,29 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "どくどく",
+      "ヘドロウェーブ",
+      "ニードルガード"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -101859,31 +101996,26 @@
      "item_name": "たべのこし",
      "tera_type": null,
      "nature": null,
-     "ability": null,
-     "move_names": null,
+     "ability": "プレッシャー",
+     "move_names": [
+      "みがわり",
+      "はねやすめ",
+      "てっぺき",
+      "ボディプレス"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -101909,22 +102041,22 @@
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "moves",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": "LLM候補との割当なし"
       }
      ]
     },
@@ -101940,32 +102072,25 @@
      "category": "一般",
      "item_name": "ミミロップナイト",
      "tera_type": null,
-     "nature": null,
+     "nature": "ようき",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "からげんき",
+      "トリプルアクセル"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     }
@@ -102954,6 +103079,8 @@
      "ability": null,
      "move_names": [
       "インファイト",
+      "ミサイルばり",
+      "タネマシンガン",
       "じしん"
      ],
      "evs": null,
@@ -102991,30 +103118,27 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "もえつきる"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM候補との割当なし"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM候補との割当なし"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM候補との割当なし"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM候補との割当なし"
+       "detail": null
       }
      ]
     },
@@ -104635,23 +104759,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       }
      ]
     },
@@ -104676,23 +104800,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       }
      ]
     },
@@ -104717,23 +104841,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       }
      ]
     },
@@ -104758,23 +104882,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       }
      ]
     },
@@ -104799,23 +104923,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       }
      ]
     },
@@ -104840,23 +104964,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文は基本選出の記述と画像のみで、個体ごとの性格・特性・技・努力値の記載なし"
       }
      ]
     }
@@ -107042,6 +107166,7 @@
      "move_names": [
       "フレアドライブ",
       "げきりん",
+      "ニトロチャージ",
       "つるぎのまい"
      ],
      "evs": [
@@ -107103,6 +107228,7 @@
      "nature": "ようき",
      "ability": "いかく",
      "move_names": [
+      "こおりのキバ",
       "じしん",
       "パワーウィップ",
       "りゅうのまい"
@@ -112702,32 +112828,27 @@
      "category": "一般",
      "item_name": "きあいのタスキ",
      "tera_type": null,
-     "nature": null,
+     "nature": "ようき",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "ポルターガイスト",
+      "むねんのつるぎ",
+      "つるぎのまい",
+      "かげうち"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -112743,32 +112864,27 @@
      "category": "一般",
      "item_name": "たべのこし",
      "tera_type": null,
-     "nature": null,
+     "nature": "わんぱく",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "ドリルくちばし",
+      "ボディプレス",
+      "てっぺき",
+      "はねやすめ"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -112784,32 +112900,27 @@
      "category": "一般",
      "item_name": "オボンのみ",
      "tera_type": null,
-     "nature": null,
+     "nature": "わんぱく",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "じしん",
+      "ドラゴンテール",
+      "ステルスロック",
+      "まきびし"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -112825,32 +112936,27 @@
      "category": "一般",
      "item_name": "ギャラドスナイト",
      "tera_type": null,
-     "nature": null,
+     "nature": "ようき",
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "たきのぼり",
+      "じしん",
+      "こおりのキバ",
+      "りゅうのまい"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -112868,30 +112974,30 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "はめつのひかり",
+      "ドレインキッス",
+      "めいそう",
+      "サイコキネシス"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -112907,32 +113013,22 @@
      "category": "一般",
      "item_name": "ピントレンズ",
      "tera_type": null,
-     "nature": null,
-     "ability": null,
-     "move_names": null,
+     "nature": "いじっぱり",
+     "ability": "きれあじ",
+     "move_names": [
+      "サイコカッター",
+      "せいなるつるぎ",
+      "リーフブレード",
+      "かげうち"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "high",
      "extraction_issues": [
-      {
-       "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     }
@@ -113495,6 +113591,7 @@
      "move_names": [
       "ギガドレイン",
       "はたきおとす",
+      "ちからをすいとる",
       "アンコール"
      ],
      "evs": [
@@ -113622,7 +113719,8 @@
      "move_names": [
       "かえんほうしゃ",
       "みがわり",
-      "どくどく"
+      "どくどく",
+      "かなしばり"
      ],
      "evs": [
       2,
@@ -114787,23 +114885,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       }
      ]
     },
@@ -114828,23 +114926,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       }
      ]
     },
@@ -114869,23 +114967,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       }
      ]
     },
@@ -114910,23 +115008,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       }
      ]
     },
@@ -114951,23 +115049,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       }
      ]
     },
@@ -114992,23 +115090,23 @@
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       },
       {
        "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "reason_code": "no_extractable_content",
+       "detail": "本文はYouTubeの後語りへの案内と画像のみで、個体の技・性格・努力値の記載が無い"
       }
      ]
     }
@@ -115383,6 +115481,7 @@
      "ability": "じきゅうりょく",
      "move_names": [
       "ステルスロック",
+      "ドラゴンテール",
       "てっていこうせん",
       "ラスターカノン"
      ],
@@ -116636,30 +116735,27 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "インファイト"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "low",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -116740,31 +116836,25 @@
      "item_name": "オボンのみ",
      "tera_type": null,
      "nature": null,
-     "ability": null,
-     "move_names": null,
+     "ability": "むしのしらせ",
+     "move_names": [
+      "みがわり",
+      "だいもんじ",
+      "むしのさざめき"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -116782,30 +116872,28 @@
      "tera_type": null,
      "nature": null,
      "ability": null,
-     "move_names": null,
+     "move_names": [
+      "ねばねばネット",
+      "こごえるかぜ"
+     ],
      "evs": null,
-     "extraction_source": null,
-     "extraction_confidence": null,
+     "extraction_source": "llm",
+     "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "ability",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
-      },
-      {
-       "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       },
       {
        "field": "evs",
        "reason_code": "extraction_incomplete",
-       "detail": "LLM未処理"
+       "detail": null
       }
      ]
     },
@@ -117736,6 +117824,7 @@
      "move_names": [
       "すてみタックル",
       "じしん",
+      "ほのおのパンチ",
       "ふいうち"
      ],
      "evs": [
@@ -117829,6 +117918,7 @@
      "nature": "わんぱく",
      "ability": "プレッシャー",
      "move_names": [
+      "ブレイブバード",
       "ビルドアップ",
       "とんぼがえり",
       "はねやすめ"

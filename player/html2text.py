@@ -6,6 +6,7 @@
 画像しか無い記事は alt / img src を残しておき、「本文に情報が無い」ことを後段が判定できるようにする。
 """
 import json, os, re, sys, glob
+from concurrent.futures import ProcessPoolExecutor
 from bs4 import BeautifulSoup
 
 CHARSET_RE = re.compile(rb'charset=["\']?([A-Za-z0-9_-]+)', re.I)
@@ -70,20 +71,50 @@ def to_text(html):
     return text.strip()
 
 
+def pokesol_body(path):
+    """pokesol.app の .data から、カードが6枚未満の記事の本文HTML(article.body)を返す。
+
+    6枚そろった記事は build_pokesol.py の構造化カードで足りるので対象外(None)。
+    6枚未満の記事は、カードに入らなかった個体が本文の散文で書かれていることがあるため、
+    LLM に回せるよう本文を読む(make_tasks.py は元々「6枚未満ならLLMへ」という作り)。
+    """
+    from build_pokesol import build, route_data
+    from turbo import decode
+    res = build(path)
+    if not res.get('ok') or len(res['members']) >= 6:
+        return None
+    return (route_data(decode(path)).get('article') or {}).get('body') or ''
+
+
+def convert(path):
+    """1ファイル分の変換(並列実行用)。戻り値は (key, 本文テキストまたはNone=対象外, エラー)。"""
+    key = os.path.splitext(os.path.basename(path))[0]
+    try:
+        if path.endswith('.data'):
+            body = pokesol_body(path)
+            if body is None:
+                return key, None, None
+            return key, to_text(body), None
+        return key, to_text(read_html(path)), None
+    except Exception as e:
+        return key, '' if path.endswith('.html') else None, e
+
+
 if __name__ == '__main__':
     cache, outdir = sys.argv[1], sys.argv[2]
     os.makedirs(outdir, exist_ok=True)
+    # 出力を直列版と同じにするため、入力の順序(html→data、それぞれキー順)を固定し、結果もその順で集める
+    paths = (sorted(glob.glob(os.path.join(cache, '*.html')))
+             + sorted(glob.glob(os.path.join(cache, '*.data'))))
+    with ProcessPoolExecutor(max_workers=min(6, os.cpu_count() or 1)) as ex:
+        results = list(ex.map(convert, paths, chunksize=16))
     rows = []
-    for p in sorted(glob.glob(os.path.join(cache, '*.html'))):
-        key = os.path.splitext(os.path.basename(p))[0]
-        raw = read_html(p)
-        try:
-            txt = to_text(raw)
-        except Exception as e:
-            txt = ''
-            print('FAIL', key, e)
-        dest = os.path.join(outdir, key + '.txt')
-        open(dest, 'w', encoding='utf-8').write(txt)
+    for key, txt, err in results:
+        if err:
+            print('FAIL', key, err)
+        if txt is None:
+            continue
+        open(os.path.join(outdir, key + '.txt'), 'w', encoding='utf-8').write(txt)
         rows.append({'key': key, 'chars': len(txt), 'imgs': txt.count('[IMG')})
     rows.sort(key=lambda r: r['chars'])
     json.dump(rows, open(os.path.join(outdir, '_sizes.json'), 'w', encoding='utf-8'),

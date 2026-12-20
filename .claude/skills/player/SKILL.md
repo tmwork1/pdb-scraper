@@ -58,6 +58,7 @@ uv run python player/html2text.py $CACHE $CACHE/text
 uv run python player/make_tasks.py $CACHE data/player $CACHE/tasks --target-per-batch 20
 ```
 
+順序は build_pokesol → html2text → make_tasks のままにする(html2text は pokesol のカードが6枚未満の記事の本文も `text/` に出し、make_tasks がそれをLLMタスクにする。html2text は最大6プロセスで並列実行する)。
 出力される `N tasks -> M batches` を記録する。`$CACHE/tasks/_batches.json` にバッチ内訳(KEY一覧)が入る。
 
 ### P3. LLM抽出(Haiku並列)
@@ -75,6 +76,7 @@ uv run python player/build_ranked_teams.py --cache $CACHE [--data data/player] [
 
 (`--data` 既定 `data/player`、`--poke-guide` 既定 `../poke-guide`。poke-guide の master-data と `vendor/jpoke` を読むためで、こちらは引き続き poke-guide が兄弟ディレクトリに存在すること。)
 
+- 「未知のフォルム: dex=… form=…」で止まったら `build_ranked_teams.py` の `FORM_SPECIES_KEYS` に追加する(右辺は `../poke-guide/public/master-data/autocomplete/pokemon.json` に実在する `name`。図鑑番号・タイプで対応を確かめ、確定できないものは足さずにユーザーへ報告)。
 - 標準出力の `rejected_by_validation` を確認する。表記ゆれ(語彙に無い技名/特性名)が原因の却下が目立つ場合、`references/agent-prompts.md`「表記ゆれ辞書テンプレート」でHaiku 1体に `player/name-aliases.json` への追記候補を作らせ、追記後に build を再実行する。**2〜3回で収束すれば十分**(0件にする必要はない。実在しない/読み取れない技もある)。
 - `data/player/derived/extraction-report.json` の件数(取得できたメンバー数・技/努力値/性格/特性の充足数)を、直近コミット時点の値と比較する。大きく劣化していれば抽出のどこかが壊れている疑いがあるので原因を特定してから先に進む。
 - 先に pdb-scraper 側を commit する(P6a)。
@@ -102,7 +104,7 @@ poke-guide の GitHub Actions が毎日 `https://raw.githubusercontent.com/tmwor
   (`DATABASE_URL` は poke-guide の `.env.local` と同じ値。詳細は poke-guide のルート `CLAUDE.md`「ローカル開発環境」参照)
 - 本番へ即時反映したいとき: push 後に poke-guide のワークフロー sync-ranked-teams を手動実行するか、`../poke-guide` で `npm run ranker:seed:prod`(migrate・seed・サジェスト再集計を順に実行。実行前に出力される `DATABASE_URL host` で接続先を確認する)。
 
-**件数照合**: 反映後は poke-guide の `.env` の `DATABASE_URL` を指定して `psql "$DATABASE_URL" -c "SELECT season, count(*) FROM ranked_teams GROUP BY season ORDER BY season;"` を実行し、`data/player/season*.json` のシーズン別件数(各ファイルの `teams` の長さ)と一致することを確認する。
+**件数照合**: 反映後は poke-guide の `.env` の `DATABASE_URL` を指定して `psql "$DATABASE_URL" -c "SELECT season, count(*) FROM ranked_teams GROUP BY season ORDER BY season;"` を実行し、`data/player/season*.json` のシーズン別件数(各ファイルの `teams` の長さ)と一致することを確認する(同順位でも編成が違うチームは別行なので、ランキングJSONのユニークなチーム数と一致する。キャッシュのキーは同順位のときだけ編成由来のCRC接尾辞が付く。→README「元データ」)。
 
 ## 参照
 
