@@ -1,12 +1,12 @@
 """バトルデータベース チャンピオンズ (champs.pokedb.tokyo) からポケモンごとの使用率データを取得する。
 
-1シーズン×1ルールにつき1つのJSONファイル (data/season01_single.json など) に保存する。
+1シーズン×1ルールにつき1つのJSONファイル (data/usage/season01_single.json など) に保存する。
 
 使い方:
-    uv run scrape.py                      # 全シーズン × シングル・ダブル
-    uv run scrape.py --season 1 3-5       # シーズン1,3,4,5
-    uv run scrape.py --season 9 --rule 0  # シーズン9のシングルのみ
-    uv run scrape.py --season 9 --force   # 保存済みでも取り直す
+    uv run usage/scrape.py                      # 全シーズン × シングル・ダブル
+    uv run usage/scrape.py --season 1 3-5       # シーズン1,3,4,5
+    uv run usage/scrape.py --season 9 --rule 0  # シーズン9のシングルのみ
+    uv run usage/scrape.py --season 9 --force   # 保存済みでも取り直す
 """
 
 from __future__ import annotations
@@ -209,7 +209,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--season", nargs="+", metavar="N", help="シーズン番号 (例: 1 3-5)。省略時はサイトにある全シーズン")
     ap.add_argument("--rule", nargs="+", type=int, choices=sorted(RULE_NAMES), help="0=シングル 1=ダブル。省略時は両方")
-    ap.add_argument("--out", type=Path, default=Path("data"), help="出力先ディレクトリ (既定: data)")
+    ap.add_argument("--out", type=Path, default=Path("data/usage"), help="出力先ディレクトリ (既定: data/usage)")
     ap.add_argument("--force", action="store_true", help="保存済みのファイルも取り直して上書きする")
     ap.add_argument("--interval", type=float, default=1.0, help="リクエスト間隔の秒数 (既定: 1.0)")
     args = ap.parse_args()

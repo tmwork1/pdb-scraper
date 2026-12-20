@@ -3,20 +3,29 @@
 [バトルデータベース チャンピオンズ](https://champs.pokedb.tokyo/) からポケモンごとの使用率データを取得し、
 1シーズン×1ルールにつき1つのJSONファイルに保存するスクリプト。
 
+## 役割と配置
+
+| 役割 | スクリプト | データ | 詳細 |
+|---|---|---|---|
+| usage(使用率スクレイパー) | `usage/scrape.py` | `data/usage/season*_{single,double}.json` | 下の「使い方」「出力」 |
+| ranker(構築記事パイプライン) | `ranker/*.py` | `data/ranker/` | 下の「構築記事パイプライン」、`.claude/skills/ranker/SKILL.md`、`data/ranker/README.md` |
+
+コマンドはいずれも pdb-scraper ルートを cwd として実行する。
+
 ## 使い方
 
 ```
-uv run scrape.py                      # サイトにある全シーズン × シングル・ダブル
-uv run scrape.py --season 1 3-5       # シーズン1,3,4,5
-uv run scrape.py --season 9 --rule 0  # シーズン9のシングルのみ
-uv run scrape.py --season 9 --force   # 保存済みでも取り直して上書き
+uv run usage/scrape.py                      # サイトにある全シーズン × シングル・ダブル
+uv run usage/scrape.py --season 1 3-5       # シーズン1,3,4,5
+uv run usage/scrape.py --season 9 --rule 0  # シーズン9のシングルのみ
+uv run usage/scrape.py --season 9 --force   # 保存済みでも取り直して上書き
 ```
 
 | オプション | 内容 |
 |---|---|
 | `--season N ...` | シーズン番号。`3-5` のような範囲も可。省略時は全シーズン |
 | `--rule 0 1` | 0=シングル、1=ダブル。省略時は両方 |
-| `--out DIR` | 出力先 (既定 `data/`) |
+| `--out DIR` | 出力先 (既定 `data/usage/`) |
 | `--force` | 保存済みのファイルも取り直す (既定はスキップ) |
 | `--interval SEC` | リクエスト間隔 (既定 1.0秒) |
 
@@ -24,7 +33,7 @@ uv run scrape.py --season 9 --force   # 保存済みでも取り直して上書�
 
 ## 出力(使用率データ)
 
-`data/season01_single.json` (ダブルは `_double`)
+`data/usage/season01_single.json` (ダブルは `_double`)
 
 ```json
 {
