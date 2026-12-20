@@ -20,7 +20,7 @@ LLMの出力はそのまま信じず、名称をマスタデータ(public/master
 """
 import argparse, glob, json, os, re, sys, unicodedata
 from collections import Counter
-from common import key_of, article_type_of
+from common import article_keys, article_type_of, team_keys
 
 NATURES = {
     'さみしがり', 'いじっぱり', 'やんちゃ', 'ゆうかん', 'ずぶとい', 'わんぱく', 'のうてんき',
@@ -421,8 +421,7 @@ def main():
     moves_master, abil_master, aliases = load_master(root, here)
     moves_by_dex, abils_by_dex = load_species_knowledge(root)
     dex_of_name, mega_by_stone = load_app_species(root)
-    articles = {key_of(a['season'], a['rank']): a
-                for a in json.load(open(os.path.join(derived, 'articles-index.json'), encoding='utf-8'))}
+    articles = article_keys(json.load(open(os.path.join(derived, 'articles-index.json'), encoding='utf-8')))
     pokesol = json.load(open(os.path.join(cache, 'pokesol.json'), encoding='utf-8'))
     llm = {}
     for p in glob.glob(os.path.join(cache, 'llm', '*.json')):
@@ -448,8 +447,8 @@ def main():
     for f in sorted(glob.glob(os.path.join(data, 'ranking', '*.json'))):
         doc = json.load(open(f, encoding='utf-8'))
         season, rule = doc['season'], doc['rule']
-        for t in doc['teams']:
-            ident = (season, rule, t['rank'])
+        for k, t in zip(team_keys(season, doc['teams']), doc['teams']):
+            ident = (season, rule, k)  # 同順位でも別人のチームは k が違うので両方残る
             if ident in seen:
                 stats['duplicate_team_skipped'] += 1
                 continue
@@ -479,7 +478,6 @@ def main():
                 member['species_key'] = species_key_of(member, dex_of_name, mega_by_stone, stats)
                 members.append(member)
 
-            k = key_of(season, t['rank'])
             a = articles.get(k)
             ps = pokesol.get(k)
             # LLM由来で埋まったメンバーの field_status を id(member) 越しに引き回す
@@ -585,7 +583,8 @@ def main():
             })
             stats['teams'] += 1
 
-    out_teams.sort(key=lambda t: (t['season_number'], t['rank']))
+    # 同順位のチームの並びが取得のたびに入れ替わらないよう、記事URLまで見て順序を固定する
+    out_teams.sort(key=lambda t: (t['season_number'], t['rank'], t['article_url'] or ''))
     # シーズン×ルールごとに1ファイル(data/player/season{NN}_{rule_name}.json)。
     # シーズン共通の値(season/rule/updated_at)はヘッダーへ移し、チームごとには繰り返さない。
     groups = {}

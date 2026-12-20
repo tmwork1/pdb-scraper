@@ -3,11 +3,10 @@
 """
 import json, os, re, sys, time
 import requests
-from common import key_of, HEADERS
+from common import article_keys, HEADERS
 
 idx_path, cache = sys.argv[1], sys.argv[2]
-idx = {key_of(a['season'], a['rank']): a
-       for a in json.load(open(idx_path, encoding='utf-8'))}
+idx = article_keys(json.load(open(idx_path, encoding='utf-8')))
 
 n = 0
 for key, a in idx.items():

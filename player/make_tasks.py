@@ -5,7 +5,7 @@
 agentには新しく名前を起こさせず**この6体のどれかに割り当てさせる**。後段のマージが安定する。
 """
 import argparse, json, os, sys, glob, math
-from common import key_of
+from common import article_keys, team_keys
 
 MAX_CHARS = 24000   # 極端に長い記事は末尾を落とす(個体紹介は前〜中盤に来るのが通例)
 
@@ -20,14 +20,12 @@ args = ap.parse_args()
 sp, data_dir, outdir = args.cache_dir, args.data_dir, args.outdir
 os.makedirs(outdir, exist_ok=True)
 
-idx = {key_of(a['season'], a['rank']): a
-       for a in json.load(open(os.path.join(data_dir, 'derived', 'articles-index.json'), encoding='utf-8'))}
+idx = article_keys(json.load(open(os.path.join(data_dir, 'derived', 'articles-index.json'), encoding='utf-8')))
 
 teams = {}
 for f in sorted(glob.glob(os.path.join(data_dir, 'ranking', '*.json'))):
     d = json.load(open(f, encoding='utf-8'))
-    for t in d['teams']:
-        teams[(d['season'], t['rank'])] = t
+    teams.update(zip(team_keys(d['season'], d['teams']), d['teams']))
 
 # pokesol の構造化カードで6体そろっている記事はLLM不要
 done = {k for k, v in json.load(open(os.path.join(sp, 'pokesol.json'), encoding='utf-8')).items()
@@ -39,7 +37,7 @@ for path in sorted(glob.glob(os.path.join(sp, 'text', '*.txt'))):
     if key in done or key not in idx:
         continue
     a = idx[key]
-    t = teams.get((a['season'], a['rank']))
+    t = teams.get(key)
     if not t:
         continue
     text = open(path, encoding='utf-8').read()

@@ -6,15 +6,14 @@ pokesol.app は React Router の `.data`(turbo-stream) を取ると、記事本�
 """
 import json, os, sys, time, urllib.parse
 import requests
-from common import key_of, HEADERS
+from common import article_keys, HEADERS
 
 idx_path, cache_dir = sys.argv[1], sys.argv[2]
 os.makedirs(cache_dir, exist_ok=True)
-articles = json.load(open(idx_path, encoding='utf-8'))
+articles = article_keys(json.load(open(idx_path, encoding='utf-8')))
 
 results = []
-for n, a in enumerate(articles, 1):
-    key = key_of(a['season'], a['rank'])
+for n, (key, a) in enumerate(articles.items(), 1):
     host = urllib.parse.urlparse(a['url']).netloc
     is_pokesol = host == 'pokesol.app'
     url = a['url'] + '.data' if is_pokesol else a['url']

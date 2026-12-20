@@ -664,6 +664,72 @@
    ]
   },
   {
+   "rank": 14,
+   "rating_value": 2538.215,
+   "team": [
+    {
+     "id": "0503-01",
+     "pokemon": "ダイケンキ",
+     "form": "ヒスイのすがた",
+     "type1": "みず",
+     "type2": "あく",
+     "category": "一般",
+     "terastal": "",
+     "item": "オボンのみ"
+    },
+    {
+     "id": "0094-00",
+     "pokemon": "ゲンガー",
+     "form": "",
+     "type1": "ゴースト",
+     "type2": "どく",
+     "category": "一般",
+     "terastal": "",
+     "item": "ゲンガナイト"
+    },
+    {
+     "id": "0445-00",
+     "pokemon": "ガブリアス",
+     "form": "",
+     "type1": "ドラゴン",
+     "type2": "じめん",
+     "category": "一般",
+     "terastal": "",
+     "item": "きあいのタスキ"
+    },
+    {
+     "id": "0823-00",
+     "pokemon": "アーマーガア",
+     "form": "",
+     "type1": "ひこう",
+     "type2": "はがね",
+     "category": "一般",
+     "terastal": "",
+     "item": "たべのこし"
+    },
+    {
+     "id": "0730-00",
+     "pokemon": "アシレーヌ",
+     "form": "",
+     "type1": "みず",
+     "type2": "フェアリー",
+     "category": "一般",
+     "terastal": "",
+     "item": "しんぴのしずく"
+    },
+    {
+     "id": "0428-00",
+     "pokemon": "ミミロップ",
+     "form": "",
+     "type1": "ノーマル",
+     "type2": "",
+     "category": "一般",
+     "terastal": "",
+     "item": "ミミロップナイト"
+    }
+   ]
+  },
+  {
    "rank": 16,
    "rating_value": 2532.112,
    "team": [
@@ -3102,6 +3168,72 @@
      "category": "一般",
      "terastal": "",
      "item": "オボンのみ"
+    }
+   ]
+  },
+  {
+   "rank": 78,
+   "rating_value": 2449.854,
+   "team": [
+    {
+     "id": "0450-00",
+     "pokemon": "カバルドン",
+     "form": "",
+     "type1": "じめん",
+     "type2": "",
+     "category": "一般",
+     "terastal": "",
+     "item": "オボンのみ"
+    },
+    {
+     "id": "0149-00",
+     "pokemon": "カイリュー",
+     "form": "",
+     "type1": "ドラゴン",
+     "type2": "ひこう",
+     "category": "一般",
+     "terastal": "",
+     "item": "カイリュナイト"
+    },
+    {
+     "id": "0681-00",
+     "pokemon": "ギルガルド",
+     "form": "シールドフォルム",
+     "type1": "はがね",
+     "type2": "ゴースト",
+     "category": "一般",
+     "terastal": "",
+     "item": "たべのこし"
+    },
+    {
+     "id": "0670-05",
+     "pokemon": "フラエッテ",
+     "form": "えいえんのはな",
+     "type1": "フェアリー",
+     "type2": "",
+     "category": "一般",
+     "terastal": "",
+     "item": "フラエッテナイト"
+    },
+    {
+     "id": "0983-00",
+     "pokemon": "ドドゲザン",
+     "form": "",
+     "type1": "あく",
+     "type2": "はがね",
+     "category": "一般",
+     "terastal": "",
+     "item": "ラムのみ"
+    },
+    {
+     "id": "0908-00",
+     "pokemon": "マスカーニャ",
+     "form": "",
+     "type1": "くさ",
+     "type2": "あく",
+     "category": "一般",
+     "terastal": "",
+     "item": "こだわりスカーフ"
     }
    ]
   },
@@ -8122,6 +8254,72 @@
    ]
   },
   {
+   "rank": 344,
+   "rating_value": 2361.459,
+   "team": [
+    {
+     "id": "0445-00",
+     "pokemon": "ガブリアス",
+     "form": "",
+     "type1": "ドラゴン",
+     "type2": "じめん",
+     "category": "一般",
+     "terastal": "",
+     "item": "ラムのみ"
+    },
+    {
+     "id": "0006-00",
+     "pokemon": "リザードン",
+     "form": "",
+     "type1": "ほのお",
+     "type2": "ひこう",
+     "category": "一般",
+     "terastal": "",
+     "item": "リザードナイトＹ"
+    },
+    {
+     "id": "0959-00",
+     "pokemon": "デカヌチャン",
+     "form": "",
+     "type1": "フェアリー",
+     "type2": "はがね",
+     "category": "一般",
+     "terastal": "",
+     "item": "オボンのみ"
+    },
+    {
+     "id": "0887-00",
+     "pokemon": "ドラパルト",
+     "form": "",
+     "type1": "ドラゴン",
+     "type2": "ゴースト",
+     "category": "一般",
+     "terastal": "",
+     "item": "こだわりスカーフ"
+    },
+    {
+     "id": "1018-00",
+     "pokemon": "ブリジュラス",
+     "form": "",
+     "type1": "はがね",
+     "type2": "ドラゴン",
+     "category": "一般",
+     "terastal": "",
+     "item": "たべのこし"
+    },
+    {
+     "id": "0658-00",
+     "pokemon": "ゲッコウガ",
+     "form": "",
+     "type1": "みず",
+     "type2": "あく",
+     "category": "一般",
+     "terastal": "",
+     "item": "きあいのタスキ"
+    }
+   ]
+  },
+  {
    "rank": 345,
    "rating_value": 2360.347,
    "team": [
@@ -11740,9 +11938,9 @@
      "item": "きあいのタスキ"
     },
     {
-     "id": "0925-00",
+     "id": "0925-01",
      "pokemon": "イッカネズミ",
-     "form": "３びきかぞく",
+     "form": "４ひきかぞく",
      "type1": "ノーマル",
      "type2": "",
      "category": "一般",
@@ -13868,9 +14066,9 @@
    "rating_value": 2262.777,
    "team": [
     {
-     "id": "0925-00",
+     "id": "0925-01",
      "pokemon": "イッカネズミ",
-     "form": "３びきかぞく",
+     "form": "４ひきかぞく",
      "type1": "ノーマル",
      "type2": "",
      "category": "一般",
@@ -14722,5 +14920,5 @@
    ]
   }
  ],
- "updated_at": "2026-08-19 16:20:56"
+ "updated_at": "2026-09-15 22:46:41"
 }
