@@ -1,31 +1,31 @@
 # pdb-scraper
 
-[バトルデータベース チャンピオンズ](https://champs.pokedb.tokyo/) からポケモンごとの使用率データを取得し、
-1シーズン×1ルールにつき1つのJSONファイルに保存するスクリプト。
+[バトルデータベース チャンピオンズ](https://champs.pokedb.tokyo/) からポケモンごとの使用率データと、上位入賞チームの個体情報を取得し、
+1シーズン×1ルールにつき1つのJSONファイルに保存するスクリプト群。
 
 ## 役割と配置
 
 | 役割 | スクリプト | データ | 詳細 |
 |---|---|---|---|
-| usage(使用率スクレイパー) | `usage/scrape.py` | `data/usage/season*_{single,double}.json` | 下の「使い方」「出力」 |
-| ranker(構築記事パイプライン) | `ranker/*.py` | `data/ranker/` | 下の「構築記事パイプライン」、`.claude/skills/ranker/SKILL.md`、`data/ranker/README.md` |
+| pokemon(ポケモン単位の使用率) | `pokemon/scrape.py` | `data/pokemon/season*_{single,double}.json` | 下の「使い方」「出力」 |
+| player(プレイヤー単位の上位入賞チーム。構築記事パイプライン) | `player/*.py` | `data/player/` | 下の「構築記事パイプライン」、`.claude/skills/ranker/SKILL.md`、`data/player/README.md` |
 
 コマンドはいずれも pdb-scraper ルートを cwd として実行する。
 
 ## 使い方
 
 ```
-uv run usage/scrape.py                      # サイトにある全シーズン × シングル・ダブル
-uv run usage/scrape.py --season 1 3-5       # シーズン1,3,4,5
-uv run usage/scrape.py --season 9 --rule 0  # シーズン9のシングルのみ
-uv run usage/scrape.py --season 9 --force   # 保存済みでも取り直して上書き
+uv run pokemon/scrape.py                      # サイトにある全シーズン × シングル・ダブル
+uv run pokemon/scrape.py --season 1 3-5       # シーズン1,3,4,5
+uv run pokemon/scrape.py --season 9 --rule 0  # シーズン9のシングルのみ
+uv run pokemon/scrape.py --season 9 --force   # 保存済みでも取り直して上書き
 ```
 
 | オプション | 内容 |
 |---|---|
 | `--season N ...` | シーズン番号。`3-5` のような範囲も可。省略時は全シーズン |
 | `--rule 0 1` | 0=シングル、1=ダブル。省略時は両方 |
-| `--out DIR` | 出力先 (既定 `data/usage/`) |
+| `--out DIR` | 出力先 (既定 `data/pokemon/`) |
 | `--force` | 保存済みのファイルも取り直す (既定はスキップ) |
 | `--interval SEC` | リクエスト間隔 (既定 1.0秒) |
 
@@ -33,7 +33,7 @@ uv run usage/scrape.py --season 9 --force   # 保存済みでも取り直して�
 
 ## 出力(使用率データ)
 
-`data/usage/season01_single.json` (ダブルは `_double`)
+`data/pokemon/season01_single.json` (ダブルは `_double`)
 
 ```json
 {
@@ -63,16 +63,17 @@ uv run usage/scrape.py --season 9 --force   # 保存済みでも取り直して�
 ## 構築記事パイプライン(上位入賞チーム)
 
 公式ランキングの上位入賞チームについて、構築記事から個体情報(技・努力値・性格・特性)を抽出し、
-poke-guide に投入するための `ranked-teams.json` を作る。poke-guide から移設したもの
+poke-guide に投入するための `data/player/season{NN}_{rule}.json`(シーズン×ルール別。現状はシングルのみ)を作る。poke-guide から移設したもの
 (移設前の経緯は poke-guide の git log の `scripts/ranker`、`docs/ranker` を参照)。
 
 ### 配置
 
 ```
-ranker/                     # スクリプト(*.py)、name-aliases.json、champions-vocab.json、EXTRACTION_SPEC.md
-data/ranker/ranking/        # 公式ランキング s*_single_ranked_teams.json
-data/ranker/pokedb_html/    # 構築記事検索HTML
-data/ranker/derived/        # articles-index.json, ranked-teams.json, extraction-report.json
+player/                     # スクリプト(*.py)、name-aliases.json、champions-vocab.json、EXTRACTION_SPEC.md
+data/player/ranking/        # 公式ランキング s*_single_ranked_teams.json
+data/player/pokedb_html/    # 構築記事検索HTML
+data/player/season01_single.json …  # 投入用データ(シーズン×ルール別。build_ranked_teams.py の出力)
+data/player/derived/        # articles-index.json, extraction-report.json
 ```
 
 cwd は pdb-scraper ルート。`build_ranked_teams.py` は兄弟リポジトリ `../poke-guide`(master-data と `vendor/jpoke`)を読む。
@@ -80,17 +81,17 @@ cwd は pdb-scraper ルート。`build_ranked_teams.py` は兄弟リポジトリ
 ### 主要コマンド
 
 ```
-uv run python ranker/fetch_pokedb.py [--rule single] [--seasons auto|1,2,3]   # ランキングJSON・記事検索HTML・索引を最新化
-uv run python ranker/download_articles.py data/ranker/derived/articles-index.json $CACHE
-uv run python ranker/build_pokesol.py $CACHE $CACHE/pokesol.json
-uv run python ranker/html2text.py $CACHE $CACHE/text
-uv run python ranker/make_tasks.py $CACHE data/ranker $CACHE/tasks --target-per-batch 20
-uv run python ranker/build_ranked_teams.py --cache $CACHE [--data data/ranker] [--poke-guide ../poke-guide]   # LLM抽出(Haiku並列)の後に統合・検算
+uv run python player/fetch_pokedb.py [--rule single] [--seasons auto|1,2,3]   # ランキングJSON・記事検索HTML・索引を最新化
+uv run python player/download_articles.py data/player/derived/articles-index.json $CACHE
+uv run python player/build_pokesol.py $CACHE $CACHE/pokesol.json
+uv run python player/html2text.py $CACHE $CACHE/text
+uv run python player/make_tasks.py $CACHE data/player $CACHE/tasks --target-per-batch 20
+uv run python player/build_ranked_teams.py --cache $CACHE [--data data/player] [--poke-guide ../poke-guide]   # LLM抽出(Haiku並列)の後に統合・検算
 ```
 
 `$CACHE` はリポジトリ外の記事HTMLキャッシュ用ディレクトリ。全手順(LLM抽出の委任を含む)は `.claude/skills/ranker/SKILL.md`(`/ranker`)、
-データの意味・検算・既知の罠は [`data/ranker/README.md`](data/ranker/README.md) を参照。
-DB投入は poke-guide 側。`ranked-teams.json` を更新したら commit して main へ push すれば、poke-guide の GitHub Actions が毎日
-`https://raw.githubusercontent.com/tmwork1/pdb-scraper/main/data/ranker/derived/ranked-teams.json` を取得し、
-前回投入時から内容(sha256)が変わっていれば本番DBへ seed + サジェスト再集計する(push はユーザーの判断)。
-ローカルDBへは poke-guide で `npm run ranker:seed -- ../pdb-scraper/data/ranker/derived/ranked-teams.json`、本番へ即時反映したいときは `npm run ranker:seed:prod` か、ワークフロー sync-ranked-teams の手動実行。
+データの意味・検算・既知の罠は [`data/player/README.md`](data/player/README.md) を参照。
+DB投入は poke-guide 側。`data/player/season*.json` を更新したら commit して main へ push すれば、poke-guide の GitHub Actions が毎日
+`https://raw.githubusercontent.com/tmwork1/pdb-scraper/main/data/player/season01_single.json` から連番で(`season02_single.json`、…)ファイルが無くなるまで取得し、
+全ファイルをまとめた内容(sha256)が前回投入時から変わっていれば本番DBへ全件 seed + サジェスト再集計する(push はユーザーの判断)。
+ローカルDBへは poke-guide で `npm run ranker:seed -- ../pdb-scraper/data/player`、本番へ即時反映したいときは `npm run ranker:seed:prod` か、ワークフロー sync-ranked-teams の手動実行。

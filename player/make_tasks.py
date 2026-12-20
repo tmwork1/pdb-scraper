@@ -11,7 +11,7 @@ MAX_CHARS = 24000   # 極端に長い記事は末尾を落とす(個体紹介は
 
 ap = argparse.ArgumentParser()
 ap.add_argument('cache_dir')
-ap.add_argument('data_dir', help='data/ranker(ranking/ と derived/ を含む)')
+ap.add_argument('data_dir', help='data/player(ranking/ と derived/ を含む)')
 ap.add_argument('outdir')
 ap.add_argument('--n-batches', type=int, default=None)
 ap.add_argument('--target-per-batch', type=int, default=20)

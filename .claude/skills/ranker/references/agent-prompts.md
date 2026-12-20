@@ -10,7 +10,7 @@ Agent({
   prompt: `
 ポケモンの構築記事から個体情報を抽出する。まず以下を読み、記載の仕様に厳密に従うこと。
 
-  C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\ranker\\EXTRACTION_SPEC.md
+  C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\player\\EXTRACTION_SPEC.md
 
 担当するタスクファイル(<CACHE>\\tasks\\ 配下、計<バッチ件数>件):
   <KEY1>.md
@@ -44,8 +44,8 @@ Agent({
 ポケモン構築記事の技名/特性名の表記ゆれ辞書を更新する。
 
 以下を読む:
-  - C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\ranker\\name-aliases.json (既存の辞書。フォーマットはこれに合わせる)
-  - C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\data\\ranker\\derived\\extraction-report.json の rejected_by_validation
+  - C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\player\\name-aliases.json (既存の辞書。フォーマットはこれに合わせる)
+  - C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\data\\player\\derived\\extraction-report.json の rejected_by_validation
     (LLM出力の中で語彙照合に失敗して却下された生の文字列と件数)
 
 やること:
@@ -54,7 +54,7 @@ Agent({
   - 右辺(正式名)は、以下のいずれかに実在する文字列でなければならない。実在しない技/特性を右辺に置かない。
       - C:\\Users\\tmtmp\\Documents\\pokemon\\poke-guide\\public\\master-data\\autocomplete\\moves.json
       - C:\\Users\\tmtmp\\Documents\\pokemon\\poke-guide\\public\\master-data\\autocomplete\\abilities.json
-      - C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\ranker\\champions-vocab.json
+      - C:\\Users\\tmtmp\\Documents\\pokemon\\pdb-scraper\\player\\champions-vocab.json
   - 対応が分からない/複数候補があって確信が持てないものは候補に入れない(捏造しない)。
   - name-aliases.json そのものは編集せず、追記候補を {"左辺":"右辺", ...} の形で報告する。
 
@@ -64,4 +64,4 @@ Agent({
 })
 ```
 
-Coordinatorが報告された候補をレビューしてから `ranker/name-aliases.json` に自分で追記する(辞書は誤りが混入するとサイレントに誤った技へ寄せてしまうため、機械的に丸呑みしない)。
+Coordinatorが報告された候補をレビューしてから `player/name-aliases.json` に自分で追記する(辞書は誤りが混入するとサイレントに誤った技へ寄せてしまうため、機械的に丸呑みしない)。

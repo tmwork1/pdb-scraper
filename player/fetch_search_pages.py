@@ -1,7 +1,7 @@
 """構築記事検索(/article/search)のHTMLをシーズン・ページごとに保存する。
 
 以前は手動で1ページ目だけ保存していた。
-ページングして全ページ分を data/ranker/pokedb_html/ に保存する。
+ページングして全ページ分を data/player/pokedb_html/ に保存する。
 """
 import argparse, os, time
 import requests
@@ -52,7 +52,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--seasons', default='1,2,3')
     ap.add_argument('--rule', choices=['single', 'double'], default='single')
-    ap.add_argument('--out-dir', default='data/ranker/pokedb_html')
+    ap.add_argument('--out-dir', default='data/player/pokedb_html')
     ap.add_argument('--force', action='store_true')
     args = ap.parse_args()
 

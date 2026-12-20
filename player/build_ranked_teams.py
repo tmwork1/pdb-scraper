@@ -1,14 +1,14 @@
-"""上位入賞チームの静的データ data/ranker/derived/ranked-teams.json を組み立てる。
+"""上位入賞チームの静的データ data/player/season{NN}_{rule}.json (シーズン×ルール別) を組み立てる。
 
 入力(すべてリポジトリ内かキャッシュ):
-  data/ranker/ranking/*.json          公式ランキング(種族/フォルム/持ち物/レート)。これが常に正。
-  data/ranker/derived/articles-index.json  構築記事の索引(season/rank/URL/タイトル/プレイヤー)
+  data/player/ranking/*.json          公式ランキング(種族/フォルム/持ち物/レート)。これが常に正。
+  data/player/derived/articles-index.json  構築記事の索引(season/rank/URL/タイトル/プレイヤー)
   <cache>/pokesol.json                pokesol.app の構造化カードから機械抽出した個体情報
   <cache>/llm/*.json                  それ以外の記事からLLMが抽出した個体情報
 
 出力:
-  data/ranker/derived/ranked-teams.json   投入用データ(poke-guide の scripts/db/seed-ranked-teams.mjs が読む)
-  data/ranker/derived/extraction-report.json  どこから何件取れたか/何を弾いたかの記録
+  data/player/season{NN}_{rule}.json (シーズン×ルール別)   投入用データ(poke-guide の scripts/db/seed-ranked-teams.mjs が読む)
+  data/player/derived/extraction-report.json  どこから何件取れたか/何を弾いたかの記録
 
 方針: 公式ランキング由来の列は絶対に上書きしない。記事由来の列だけを載せる。
 LLMの出力はそのまま信じず、名称をマスタデータ(public/master-data/autocomplete)と照合し、
@@ -20,7 +20,7 @@ LLMの出力はそのまま信じず、名称をマスタデータ(public/master
 """
 import argparse, glob, json, os, re, sys, unicodedata
 from collections import Counter
-from common import key_of
+from common import key_of, article_type_of
 
 NATURES = {
     'さみしがり', 'いじっぱり', 'やんちゃ', 'ゆうかん', 'ずぶとい', 'わんぱく', 'のうてんき',
@@ -102,7 +102,7 @@ def load_master(root, here):
     public/master-data/autocomplete だけでは足りない: チャンピオンズで追加された
     パラパラチャージ / ひけんちえなみ / ルミナコリドー / わざわいのかぎ 等が入っておらず、
     それだけで検証すると実在する技を捨ててしまう。pokesol.app のマスタ由来の語彙
-    (ranker/champions-vocab.json)と和集合を取る。
+    (player/champions-vocab.json)と和集合を取る。
     """
     def names(f):
         p = os.path.join(root, 'public/master-data/autocomplete', f)
@@ -356,7 +356,7 @@ def issue_detail_of_raw(raw):
 def build_extraction_issues(member, k, a, ps, llm, manifest, field_status):
     """メンバーの nature/ability/moves/evs のうちNULLのものについて reason_code を判定する。
 
-    上から順に該当するものを採る(詳細は ranker/EXTRACTION_SPEC.md ではなく、
+    上から順に該当するものを採る(詳細は player/EXTRACTION_SPEC.md ではなく、
     パイプラインの各段階 download_articles.py → build_pokesol.py → html2text.py/make_tasks.py →
     LLM抽出 → build_ranked_teams.py の検証、の順に対応する):
       1. 記事自体が無い                             -> article_not_found
@@ -403,9 +403,13 @@ def build_extraction_issues(member, k, a, ps, llm, manifest, field_status):
     return issues
 
 
+# ranking の rule(日本語) → (rule 番号, ファイル名に使う名前)。未知の rule はエラーにする。
+RULES = {'シングル': (0, 'single'), 'ダブル': (1, 'double')}
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--data', default='data/ranker', help='ranking/ と derived/ を含むディレクトリ')
+    ap.add_argument('--data', default='data/player', help='ranking/ と derived/ を含むディレクトリ(season*.json の出力先も兼ねる)')
     ap.add_argument('--poke-guide', default='../poke-guide', help='poke-guide リポジトリ(master-data と vendor/jpoke を参照)')
     ap.add_argument('--cache', required=True, help='pokesol.json と llm/ があるディレクトリ')
     args = ap.parse_args()
@@ -569,31 +573,44 @@ def main():
                 'season': season,
                 'season_number': doc['season_number'],
                 'rule': rule,
+                'source_updated_at': doc.get('updated_at'),
                 'rank': t['rank'],
                 'rating': t['rating_value'],
                 'trainer_name': a['trainer'] if a else None,
                 'article_url': a['url'] if a else None,
+                'article_type': article_type_of(a['url']) if a else None,
                 'article_title': a['title'] if a else None,
                 'article_host': re.sub(r'^https?://([^/]+).*', r'\1', a['url']) if a else None,
-                'source_updated_at': doc.get('updated_at'),
                 'members': members,
             })
             stats['teams'] += 1
 
     out_teams.sort(key=lambda t: (t['season_number'], t['rank']))
-    doc = {
-        'generated_by': 'ranker/build_ranked_teams.py',
-        'sources': {
-            'ranking': sorted(os.path.basename(p) for p in glob.glob(os.path.join(data, 'ranking', '*.json'))),
-            'articles': 'data/ranker/derived/articles-index.json',
-        },
-        'ev_scale': {'per_stat_max': EV_MAX, 'total': EV_TOTAL,
-                     'note': 'チャンピオンズは努力値0〜32・合計66。旧作の0〜252スケールではない。'},
-        'teams': out_teams,
-    }
+    # シーズン×ルールごとに1ファイル(data/player/season{NN}_{rule_name}.json)。
+    # シーズン共通の値(season/rule/updated_at)はヘッダーへ移し、チームごとには繰り返さない。
+    groups = {}
+    for t in out_teams:
+        groups.setdefault((t['season_number'], t['season'], t['rule'], t['source_updated_at']), []).append(t)
     os.makedirs(derived, exist_ok=True)
-    json.dump(doc, open(os.path.join(derived, 'ranked-teams.json'), 'w', encoding='utf-8'),
-              ensure_ascii=False, indent=1)
+    written = []
+    for (season_number, season_name, rule, updated_at), teams in sorted(groups.items(), key=lambda kv: kv[0][:1] + (kv[0][2],)):
+        if rule not in RULES:
+            sys.exit(f'未知の rule: {rule!r}(対応: {list(RULES)})。RULES に追加してください')
+        rule_no, rule_name = RULES[rule]
+        doc = {
+            'season': season_number, 'season_name': season_name,
+            'rule': rule_no, 'rule_name': rule_name,
+            'updated_at': updated_at,
+            'ev_scale': {'per_stat_max': EV_MAX, 'total': EV_TOTAL,
+                         'note': 'チャンピオンズは努力値0〜32・合計66。旧作の0〜252スケールではない。'},
+            'teams': [{k: v for k, v in t.items()
+                       if k not in ('season', 'season_number', 'rule', 'source_updated_at')} for t in teams],
+        }
+        path = os.path.join(data, f'season{season_number:02d}_{rule_name}.json')
+        with open(path, 'w', encoding='utf-8') as fp:
+            json.dump(doc, fp, ensure_ascii=False, indent=1)
+        written.append(path)
+    print('wrote', *written, sep='\n  ')
 
     report = {
         'stats': dict(stats),

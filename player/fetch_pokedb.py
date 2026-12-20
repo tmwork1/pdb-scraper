@@ -51,9 +51,9 @@ def main():
     ap.add_argument('--rule', choices=['single', 'double'], default='single')
     ap.add_argument('--seasons', default='auto',
                     help="'auto'(既定) か '1,2,3' のようなカンマ区切り")
-    ap.add_argument('--teams-dir', default='data/ranker/ranking')
-    ap.add_argument('--html-dir', default='data/ranker/pokedb_html')
-    ap.add_argument('--index', default='data/ranker/derived/articles-index.json')
+    ap.add_argument('--teams-dir', default='data/player/ranking')
+    ap.add_argument('--html-dir', default='data/player/pokedb_html')
+    ap.add_argument('--index', default='data/player/derived/articles-index.json')
     args = ap.parse_args()
 
     seasons = (detect_seasons(args.rule) if args.seasons == 'auto'
@@ -69,7 +69,7 @@ def main():
         fetch_search_pages.fetch_season(season, args.rule, args.html_dir, force)
 
     os.makedirs(os.path.dirname(args.index), exist_ok=True)
-    subprocess.run([sys.executable, os.path.join('ranker', 'extract_articles.py'), args.index, args.html_dir],
+    subprocess.run([sys.executable, os.path.join('player', 'extract_articles.py'), args.index, args.html_dir],
                    cwd=ROOT, check=True)
 
 

@@ -1,4 +1,4 @@
-"""公式ランキングJSON(data/ranker/ranking/s{season}_{rule}_ranked_teams.json)を取得する。
+"""公式ランキングJSON(data/player/ranking/s{season}_{rule}_ranked_teams.json)を取得する。
 
 champs.pokedb.tokyo の opendata エンドポイントを叩くだけ。以前は手動でcurl/ブラウザ保存していた。
 """
@@ -33,7 +33,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--seasons', default='1,2,3')
     ap.add_argument('--rule', choices=['single', 'double'], default='single')
-    ap.add_argument('--out-dir', default='data/ranker/ranking')
+    ap.add_argument('--out-dir', default='data/player/ranking')
     ap.add_argument('--force', action='store_true')
     args = ap.parse_args()
 
