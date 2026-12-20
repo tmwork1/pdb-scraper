@@ -4761,17 +4761,19 @@
       "ちょうはつ",
       "りゅうのまい"
      ],
-     "evs": null,
+     "evs": [
+      11,
+      22,
+      1,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -4864,16 +4866,17 @@
       "ダブルウイング",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      28,
+      32,
+      1,
+      0,
+      0,
+      5
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -14899,7 +14902,14 @@
       "パワージェム",
       "どくびし"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      32,
+      0,
+      14,
+      0,
+      20
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
@@ -14907,11 +14917,6 @@
        "field": "ability",
        "reason_code": "validation_rejected",
        "detail": "おくびょう"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
       }
      ]
     },
@@ -21650,16 +21655,17 @@
       "アクアジェット",
       "アンコール"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      8,
+      24,
+      0,
+      2
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -28454,17 +28460,19 @@
       "みがわり",
       "わるだくみ"
      ],
-     "evs": null,
+     "evs": [
+      15,
+      0,
+      4,
+      18,
+      0,
+      29
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -28490,17 +28498,19 @@
       "アクアジェット",
       "アンコール"
      ],
-     "evs": null,
+     "evs": [
+      30,
+      0,
+      11,
+      14,
+      0,
+      11
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -28526,17 +28536,19 @@
       "かえんほうしゃ",
       "とんぼがえり"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -28562,7 +28574,14 @@
       "アームハンマー",
       "かみなりパンチ"
      ],
-     "evs": null,
+     "evs": [
+      16,
+      25,
+      0,
+      0,
+      0,
+      25
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
@@ -28573,11 +28592,6 @@
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -28603,17 +28617,19 @@
       "かげうち",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      1,
+      32,
+      1,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -49748,17 +49764,19 @@
       "ふいうち",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      30,
+      6,
+      0,
+      0,
+      9,
+      21
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -49784,17 +49802,19 @@
       "かげうち",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      13,
+      32,
+      13,
+      0,
+      0,
+      8
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -49820,17 +49840,19 @@
       "アンコール",
       "アクアジェット"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      0,
+      28,
+      0,
+      6
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -49856,7 +49878,14 @@
       "あくび",
       "なまける"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      32,
+      2,
+      0,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "low",
      "extraction_issues": [
@@ -49867,11 +49896,6 @@
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -49938,7 +49962,14 @@
       "リーフブレード",
       "かげうち"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "low",
      "extraction_issues": [
@@ -49949,11 +49980,6 @@
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }

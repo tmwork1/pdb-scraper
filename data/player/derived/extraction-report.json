@@ -7,10 +7,10 @@
   "teams_from_pokesol": 706,
   "teams": 2088,
   "teams_from_llm": 1159,
-  "teams_with_article_no_data": 263,
+  "teams_with_article_no_data": 262,
   "llm_low_confidence_by_learnset": 168,
-  "members_from_llm": 6122,
-  "llm_slot_reassigned": 581,
+  "members_from_llm": 6127,
+  "llm_slot_reassigned": 556,
   "pokesol_duplicate_card_overwrote": 27,
   "empty_member_slot_skipped": 5,
   "llm_payloads_dropped_no_slot": 7,
@@ -19,11 +19,11 @@
  },
  "members_total": 12523,
  "members_with_moves": 10132,
- "members_with_evs": 7134,
+ "members_with_evs": 7314,
  "members_with_nature": 7997,
  "members_with_ability": 7702,
  "extraction_issues_by_reason": {
-  "extraction_incomplete": 11104,
+  "extraction_incomplete": 10924,
   "no_extractable_content": 5332,
   "validation_rejected": 475,
   "fetch_failed": 216
@@ -2973,11 +2973,6 @@
    "name": "メガリザードンX"
   },
   {
-   "key": "M4_00163",
-   "source": "llm",
-   "reason": "0 payloads vs 6 open slots"
-  },
-  {
    "key": "M4_00186",
    "source": "llm",
    "reason": "0 payloads vs 6 open slots"
@@ -3123,5 +3118,5 @@
    "name": "メガギャラドス"
   }
  ],
- "unmatched_count": 81
+ "unmatched_count": 80
 }

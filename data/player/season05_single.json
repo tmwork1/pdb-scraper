@@ -923,16 +923,17 @@
       "かえんほうしゃ",
       "わるだくみ"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 2,
@@ -954,16 +955,17 @@
       "つるぎのまい",
       "ドレインパンチ"
      ],
-     "evs": null,
+     "evs": [
+      17,
+      32,
+      16,
+      0,
+      0,
+      1
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -985,16 +987,17 @@
       "ステルスロック",
       "がんせきふうじ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      15,
+      0,
+      19,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -1016,16 +1019,17 @@
       "おにび",
       "いたみわけ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      13,
+      7
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -1047,16 +1051,17 @@
       "パワージェム",
       "トリック"
      ],
-     "evs": null,
+     "evs": [
+      1,
+      0,
+      1,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -1078,16 +1083,17 @@
       "はねやすめ",
       "のろい"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      22,
+      0,
+      12,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     }
    ]
   },
@@ -2581,16 +2587,17 @@
       "はめつのひかり",
       "めいそう"
      ],
-     "evs": null,
+     "evs": [
+      12,
+      0,
+      3,
+      32,
+      0,
+      19
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -2612,16 +2619,17 @@
       "せいなるつるぎ",
       "クイックターン"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      32,
+      5,
+      0,
+      0,
+      29
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -2643,16 +2651,17 @@
       "はたきおとす",
       "はねやすめ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      20,
+      0,
+      14,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -2674,16 +2683,17 @@
       "マジカルシャイン",
       "みがわり"
      ],
-     "evs": null,
+     "evs": [
+      1,
+      0,
+      8,
+      28,
+      0,
+      29
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -2705,16 +2715,17 @@
       "おにび",
       "いたみわけ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      16,
+      0,
+      18,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     }
    ]
   },
@@ -2747,16 +2758,17 @@
       "マジカルシャイン",
       "ステルスロック"
      ],
-     "evs": null,
+     "evs": [
+      1,
+      0,
+      1,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 2,
@@ -2778,16 +2790,17 @@
       "じしん",
       "ドラゴンテール"
      ],
-     "evs": null,
+     "evs": [
+      31,
+      0,
+      18,
+      0,
+      4,
+      13
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -2809,16 +2822,17 @@
       "みがわり",
       "わるだくみ"
      ],
-     "evs": null,
+     "evs": [
+      13,
+      0,
+      0,
+      23,
+      1,
+      29
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -2840,16 +2854,17 @@
       "つるぎのまい",
       "はねやすめ"
      ],
-     "evs": null,
+     "evs": [
+      30,
+      32,
+      4,
+      0,
+      0,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -2871,16 +2886,17 @@
       "かげうち",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      28,
+      32,
+      3,
+      0,
+      0,
+      3
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -2902,16 +2918,17 @@
       "せいなるつるぎ",
       "クイックターン"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     }
    ]
   },
@@ -3689,7 +3706,14 @@
      "nature": null,
      "ability": "プレッシャー",
      "move_names": null,
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      9,
+      0,
+      15,
+      10
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
@@ -3700,11 +3724,6 @@
       },
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -3730,17 +3749,19 @@
       "めいそう",
       "こうごうせい"
      ],
-     "evs": null,
+     "evs": [
+      24,
+      0,
+      7,
+      13,
+      0,
+      22
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -3802,16 +3823,17 @@
       "せいなるつるぎ",
       "クイックターン"
      ],
-     "evs": null,
+     "evs": [
+      10,
+      26,
+      0,
+      0,
+      4,
+      26
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -3833,17 +3855,19 @@
       "おにび",
       "いたみわけ"
      ],
-     "evs": null,
+     "evs": [
+      14,
+      0,
+      6,
+      20,
+      0,
+      26
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -3869,17 +3893,19 @@
       "ステルスロック",
       "ねむる"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      15,
+      0,
+      14,
+      5
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "nature",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -4887,16 +4913,17 @@
       "エナジーボール",
       "にほんばれ"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 2,
@@ -4918,16 +4945,17 @@
       "ちょうはつ",
       "はねやすめ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      15,
+      1,
+      0,
+      18,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -4949,16 +4977,17 @@
       "がんせきふうじ",
       "どくづき"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      32,
+      2,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -4980,16 +5009,17 @@
       "アクアジェット",
       "ハイドロカノン"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      2,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -5011,16 +5041,17 @@
       "リーフストーム",
       "ふいうち"
      ],
-     "evs": null,
+     "evs": [
+      4,
+      0,
+      0,
+      31,
+      1,
+      30
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -5042,16 +5073,17 @@
       "かみなりパンチ",
       "フレアドライブ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      4,
+      0,
+      0,
+      12,
+      18
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     }
    ]
   },
@@ -22157,16 +22189,17 @@
       "めいそう",
       "アンコール"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      0,
+      11,
+      0,
+      23
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -22721,17 +22754,19 @@
       "おにび",
       "まもる"
      ],
-     "evs": null,
+     "evs": [
+      14,
+      0,
+      0,
+      21,
+      0,
+      31
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "medium",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -22757,17 +22792,19 @@
       "みきり",
       "ねがいごと"
      ],
-     "evs": null,
+     "evs": [
+      31,
+      0,
+      32,
+      0,
+      3,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -22793,17 +22830,19 @@
       "アクアジェット",
       "アンコール"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      0,
+      2
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -22829,16 +22868,17 @@
       "がんせきふうじ",
       "ステルスロック"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -22860,17 +22900,19 @@
       "アクアジェット",
       "サイコカッター"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -22896,17 +22938,19 @@
       "インファイト",
       "はねやすめ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      0,
+      2
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -23616,16 +23660,17 @@
       "アクアジェット",
       "こうそくいどう"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      32,
+      13,
+      0,
+      0,
+      21
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -24655,16 +24700,17 @@
       "わるだくみ",
       "ちからをすいとる"
      ],
-     "evs": null,
+     "evs": [
+      28,
+      0,
+      12,
+      21,
+      0,
+      5
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -24686,16 +24732,17 @@
       "はねやすめ",
       "みがわり"
      ],
-     "evs": null,
+     "evs": [
+      31,
+      3,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -24717,16 +24764,17 @@
       "あくび",
       "なまける"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      23,
+      0,
+      11,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -24743,17 +24791,19 @@
      "nature": "いじっぱり",
      "ability": "いかく",
      "move_names": null,
-     "evs": null,
+     "evs": [
+      29,
+      10,
+      21,
+      0,
+      0,
+      6
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "moves",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -25588,16 +25638,17 @@
       "みがわり",
       "アンコール"
      ],
-     "evs": null,
+     "evs": [
+      26,
+      0,
+      32,
+      0,
+      6,
+      2
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 2,
@@ -25619,16 +25670,17 @@
       "ステルスロック",
       "あくび"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      12,
+      0,
+      22,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -25650,16 +25702,17 @@
       "キラースピン",
       "ステルスロック"
      ],
-     "evs": null,
+     "evs": [
+      7,
+      0,
+      1,
+      26,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -25681,16 +25734,17 @@
       "ウェザーボール",
       "せいちょう"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -25712,16 +25766,17 @@
       "ソーラービーム",
       "はねやすめ"
      ],
-     "evs": null,
+     "evs": [
+      18,
+      0,
+      6,
+      26,
+      1,
+      15
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -25743,7 +25798,14 @@
       "れいとうビーム",
       "アクアジェット"
      ],
-     "evs": null,
+     "evs": [
+      23,
+      0,
+      1,
+      32,
+      0,
+      10
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
@@ -25754,11 +25816,6 @@
       },
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -25919,16 +25976,17 @@
       "くろいきり",
       "じこさいせい"
      ],
-     "evs": null,
+     "evs": [
+      31,
+      0,
+      31,
+      0,
+      2,
+      2
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -26486,17 +26544,19 @@
       "こごえるかぜ",
       "わるだくみ"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -26522,17 +26582,19 @@
       "どくづき",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -26558,17 +26620,19 @@
       "10まんボルト",
       "あくのはどう"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      0,
+      1,
+      32,
+      1,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -26594,17 +26658,19 @@
       "ちょうはつ",
       "りゅうのまい"
      ],
-     "evs": null,
+     "evs": [
+      29,
+      9,
+      8,
+      0,
+      1,
+      19
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -26630,17 +26696,19 @@
       "のろい",
       "おにび"
      ],
-     "evs": null,
+     "evs": [
+      21,
+      13,
+      5,
+      0,
+      1,
+      26
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -26666,17 +26734,19 @@
       "みきり",
       "ストーンエッジ"
      ],
-     "evs": null,
+     "evs": [
+      16,
+      32,
+      0,
+      0,
+      0,
+      18
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -28275,17 +28345,19 @@
       "みわくのボイス",
       "わるだくみ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      0,
+      0,
+      4,
+      30
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
       {
        "field": "ability",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      },
-      {
-       "field": "evs",
        "reason_code": "extraction_incomplete",
        "detail": null
       }
@@ -36927,7 +36999,14 @@
       "ドリルライナー",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      8,
+      26,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
      "extraction_issues": [
@@ -36935,11 +37014,6 @@
        "field": "ability",
        "reason_code": "validation_rejected",
        "detail": "くだけるよろい→すじがねいり"
-      },
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
       }
      ]
     },
@@ -36963,16 +37037,17 @@
       "フリーズドライ",
       "アンコール"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      0,
+      0,
+      32,
+      2,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -36994,16 +37069,17 @@
       "かげうち",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -37025,16 +37101,17 @@
       "インファイト",
       "つるぎのまい"
      ],
-     "evs": null,
+     "evs": [
+      23,
+      21,
+      0,
+      0,
+      0,
+      22
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -37056,16 +37133,17 @@
       "10まんボルト",
       "はどうだん"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -37087,16 +37165,17 @@
       "むしのさざめき",
       "ねばねばネット"
      ],
-     "evs": null,
+     "evs": [
+      13,
+      0,
+      0,
+      32,
+      0,
+      21
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     }
    ]
   },
@@ -39639,16 +39718,17 @@
       "れいとうビーム",
       "どくびし"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 2,
@@ -39670,16 +39750,17 @@
       "まもる",
       "かみなりパンチ"
      ],
-     "evs": null,
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 3,
@@ -39701,16 +39782,17 @@
       "とんぼがえり",
       "はねやすめ"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      2,
+      17,
+      0,
+      15,
+      0
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 4,
@@ -39732,16 +39814,17 @@
       "ドラゴンテール",
       "まきびし"
      ],
-     "evs": null,
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      0,
+      2
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 5,
@@ -39763,16 +39846,17 @@
       "めいそう",
       "ねむる"
      ],
-     "evs": null,
+     "evs": [
+      31,
+      0,
+      25,
+      0,
+      0,
+      10
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     },
     {
      "slot": 6,
@@ -39794,16 +39878,17 @@
       "アクアジェット",
       "クイックターン"
      ],
-     "evs": null,
+     "evs": [
+      0,
+      32,
+      2,
+      0,
+      0,
+      32
+     ],
      "extraction_source": "llm",
      "extraction_confidence": "high",
-     "extraction_issues": [
-      {
-       "field": "evs",
-       "reason_code": "extraction_incomplete",
-       "detail": null
-      }
-     ]
+     "extraction_issues": []
     }
    ]
   },
