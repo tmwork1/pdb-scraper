@@ -155,7 +155,7 @@ LLMが「テラスタイプ」として返してきた値は記事の読み違�
 
 ## 再生成
 
-新シーズン追加時の実行手順は `.claude/skills/ranker/SKILL.md` を参照(pdb-scraper で `/ranker` を起動)。
+新シーズン追加時の実行手順は `.claude/skills/player/SKILL.md` を参照(pdb-scraper で `/player` を起動)。
 cwd は PDB ルートで、スクリプトは `uv run python player/<script>.py ...` で実行する。
 `build_ranked_teams.py` は `--data`(既定 `data/player`)・`--poke-guide`(既定 `../poke-guide`。master-data と `vendor/jpoke` を読む)・`--cache` を取る。
 

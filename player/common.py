@@ -1,4 +1,4 @@
-"""ranker パイプライン共通のキー生成・HTTPヘッダー。"""
+"""player パイプライン共通のキー生成・HTTPヘッダー。"""
 from urllib.parse import urlparse
 
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '

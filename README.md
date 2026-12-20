@@ -8,7 +8,7 @@
 | 役割 | スクリプト | データ | 詳細 |
 |---|---|---|---|
 | pokemon(ポケモン単位の使用率) | `pokemon/scrape.py` | `data/pokemon/season*_{single,double}.json` | 下の「使い方」「出力」 |
-| player(プレイヤー単位の上位入賞チーム。構築記事パイプライン) | `player/*.py` | `data/player/` | 下の「構築記事パイプライン」、`.claude/skills/ranker/SKILL.md`、`data/player/README.md` |
+| player(プレイヤー単位の上位入賞チーム。構築記事パイプライン) | `player/*.py` | `data/player/` | 下の「構築記事パイプライン」、`.claude/skills/player/SKILL.md`、`data/player/README.md` |
 
 コマンドはいずれも pdb-scraper ルートを cwd として実行する。
 
@@ -89,7 +89,7 @@ uv run python player/make_tasks.py $CACHE data/player $CACHE/tasks --target-per-
 uv run python player/build_ranked_teams.py --cache $CACHE [--data data/player] [--poke-guide ../poke-guide]   # LLM抽出(Haiku並列)の後に統合・検算
 ```
 
-`$CACHE` はリポジトリ外の記事HTMLキャッシュ用ディレクトリ。全手順(LLM抽出の委任を含む)は `.claude/skills/ranker/SKILL.md`(`/ranker`)、
+`$CACHE` はリポジトリ外の記事HTMLキャッシュ用ディレクトリ。全手順(LLM抽出の委任を含む)は `.claude/skills/player/SKILL.md`(`/player`)、
 データの意味・検算・既知の罠は [`data/player/README.md`](data/player/README.md) を参照。
 DB投入は poke-guide 側。`data/player/season*.json` を更新したら commit して main へ push すれば、poke-guide の GitHub Actions が毎日
 `https://raw.githubusercontent.com/tmwork1/pdb-scraper/main/data/player/season01_single.json` から連番で(`season02_single.json`、…)ファイルが無くなるまで取得し、

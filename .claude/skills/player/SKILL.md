@@ -1,6 +1,6 @@
 ---
-name: ranker
-description: 新シーズンの公式ランキングJSON(data/player/ranking/s{n}_single_ranked_teams.json)が増えたときに、対応する構築記事をダウンロード→機械抽出(pokesol)/LLM抽出(その他)→統合(season{NN}_{rule}.json 生成)までを pdb-scraper で行い、commit → push(ユーザー確認のうえ)で poke-guide の日次同期経由で本番へ反映する(即時/ローカル投入は poke-guide 側のコマンド)。手順の全体像と各生成物の意味は data/player/README.md に詳しい。「新シーズンの上位チームデータを取り込んで」「構築記事を解析してランキングDBを更新して」「rankerを回して」「上位チームの個体情報を最新化して」といった依頼に使う。
+name: player
+description: 新シーズンの公式ランキングJSON(data/player/ranking/s{n}_single_ranked_teams.json)が増えたときに、対応する構築記事をダウンロード→機械抽出(pokesol)/LLM抽出(その他)→統合(season{NN}_{rule}.json 生成)までを pdb-scraper で行い、commit → push(ユーザー確認のうえ)で poke-guide の日次同期経由で本番へ反映する(即時/ローカル投入は poke-guide 側のコマンド)。手順の全体像と各生成物の意味は data/player/README.md に詳しい。「新シーズンの上位チームデータを取り込んで」「構築記事を解析してランキングDBを更新して」「playerを回して」「rankerを回して」「上位チームの個体情報を最新化して」といった依頼に使う。
 ---
 
 # 上位入賞チーム データ更新パイプライン
